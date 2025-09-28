@@ -1,0 +1,16 @@
+3. De acordo com as modificações realizadas, a classe TesteProduto continua
+ * compilando? Se não, quais são os erros apresentados. Explique cada um deles.
+ * Altere a classe TesteProduto para que a mesma volte a funcionar, de acordo
+ * com as mudanças realizadas nos exercícios 1 e 2 deste capítulo.
+
+Resposta:
+A classe TestaProduto não compila, devido as mudanças feitas nas classesProduto e Fornecedor
+
+Erro 1: constructor Produto in class Produto cannot be applied to given types
+Esse erro ocorre porque as classes Produto e Frnecedor, 
+possuei construtores com paramentros, agora para instanciar um objeto é 
+preciso passar os argumentos esperados
+
+Erro 2: has private access
+isso ocorre por que os atributos das classes foram modificados para privado,  Isso significa 
+que eles só podem ser acessados (lidos ou modificados) de dentro da própria classe.
