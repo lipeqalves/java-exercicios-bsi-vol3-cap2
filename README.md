@@ -76,7 +76,7 @@ acumulado dos valores dos produtos, dividido pelo número de produtos criados.
 
 **Resultado:**
 
-Verificar o arquivo exercicio08.txt
+![Exemplo de saída do Exercício 05](imagens/Cap1Exercicio05.png)
 
 ---
 
@@ -143,29 +143,6 @@ java TestaProduto
 ```
 
 Assim, vai ser posivel testar vizualizar o cadastro de um unico produto.
-
-```sh
-javac TestaConjuntoProdutos.java
-```
-
-```sh
-java TestaConjuntoProdutos
-```
-
-dessa forma teremos o exemplos para cadastrar, excluir, atualizar e atualizar preço de varios produtos.
-
-#### Exemplo do menu exibido
-
-```text
-===== MENU DE EXERCÍCIOS =====
-1 - Cadastrar Produto
-2 - Remover Produto
-3 - Vizualizar Produto
-4 - Atualizar Produto
-5 - Atualizar Preço do Produto
-0 - Sair
-Escolha uma opção:
-```
 
 ---
 
