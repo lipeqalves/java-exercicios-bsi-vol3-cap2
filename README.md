@@ -1,29 +1,31 @@
-# Programação II - Exercícios Capítulo 3 (Volume 2) - UFRPE EAD
+# Programação II - Exercícios Capítulo 2 (Volume 3) - UFRPE EAD
 
-**"Este projeto reúne os exercícios do Capítulo 1 (Objetos em Java) do Volume 3 da apostila da disciplina de Programação II, do curso de Bacharelado em Sistemas de Informação (EAD) da UFRPE.
+**"Este projeto reúne os exercícios do Capítulo 2 (Construtores, Encapsulamento e Atributos Estáticos) do Volume 3 da apostila da disciplina de Programação II, do curso de Bacharelado em Sistemas de Informação (EAD) da UFRPE.
 
 O material didático, escrito por Fernando Trinta, publicado pela UFRPE, explora a aplicação prática da Programação Orientada a Objetos com Java. Os exercícios foram implementados em um único projeto, com o objetivo de aplicar e fixar os conceitos estudados no capítulo, como a implementação de classes e objetos, o uso de construtores, encapsulamento e a sobrecarga de métodos."**
 
 ## Estrutura do Projeto
 
 - `TesteProduto.java`: Para vizualizar o cadastro de produtos com informações fixa no codigo.
-- `TestaConjuntoProdutos.java`: Com um menu onde é posivel escolher entre, cadatrar, atualizar, remover e atualizar o preço dos produtos.
 
 ## Exercícios
 
 ### Exercício 01
 
-**Descrição:** 1. Implemente em Java uma classe que represente um produto. Um produto tem como atributos um código (um inteiro), um nome (uma string) e um valor (um float).
+**Descrição:** Modifique as classes Produto e Fornecedor especificadas nos exercícios do
+capítulo 1 deste volume, para que cada uma delas forneça um construtor onde
+sejam passados parâmetros para inicializar todos os atributos de cada classe.
 
 **Resultado:**
 
-![Exemplo de saída do Exercício 01](imagens/Cap1Exercicio01.png)
+![Exemplo do Exercício 01](imagens/Cap1Exercicio01.png)
 
 ---
 
 ### Exercício 02
 
-**Descrição:** 2. Implemente outra classe que represente um fornecedor. Cada fornecedor possui como atributos seu CNPJ (uma string) e seu nome.
+**Descrição:** Modifique as classes Produto e Fornecedor, fazendo com que todos seus
+atributos sejam privados. Crie métodos acessores para cada atributo destas classes.
 
 **Resultado:**
 
@@ -33,20 +35,21 @@ O material didático, escrito por Fernando Trinta, publicado pela UFRPE, explora
 
 ### Exercício 03
 
-**Descrição:** Modifique a classe Produto implementada na questão 1 e faça com que cada produto tenha uma associação com um fornecedor. Em outras palavras, crie um
-atributo fornecedor (do tipo Fornecedor) na classe Produto.
+**Descrição:** De acordo com as modificações realizadas, a classe TesteProduto continua
+compilando? Se não, quais são os erros apresentados. Explique cada um deles.
+Altere a classe TesteProduto para que a mesma volte a funcionar, de acordo
+com as mudanças realizadas nos exercícios 1 e 2 deste capítulo.
 
 **Resultado:**
 
-![Exemplo de saída do Exercício 03](imagens/Cap1Exercicio03.png)
+ver aqquivo exercicio03.txt
 
 ---
 
 ### Exercício 04
 
-**Descrição:** Implemente um método atualizarPreco na classe produto que receba
-como parâmetro um valor (um float) que representa um percentual. O valor
-passado deve aumentar o valor do produto.
+**Descrição:** Modifique a classe Produto, adicionando dois atributos estáticos chamados
+totalProdutos e numeroProdutos.
 
 **Resultado:**
 
@@ -54,13 +57,11 @@ passado deve aumentar o valor do produto.
 
 ---
 
-### Exercício 05, 06, 07
+### Exercício 05
 
-**Descrição:** Crie uma classe TesteProduto. No método main desta classe, instancie três produtos e dois fornecedores.
-Modifique a classe TesteProduto e conceda um aumento de 15% nos dois
-produtos. Utilize o método atualizarPreco para esta operação.
-Modifique a classe TesteProduto e após a criação do produto1, faça com que
-o fornecedor deste produto seja uma referência nula.
+**Descrição:** Modifique o construtor da classe Produto, fazendo com que, a cada novo
+produto, a variável estática numeroProdutos seja incrementada de um, e a
+variável estática totalProdutos seja acrescida com o valor do produto criado.
 
 **Resultado:**
 
@@ -68,11 +69,10 @@ o fornecedor deste produto seja uma referência nula.
 
 ---
 
-### Exercício 08
+### Exercício 06
 
-**Descrição:** De acordo com a modificação da questão anterior, explique quais seriam os objetos
-que poderiam ser capturados pelo coletor de lixo e devolvidos como área livre para
-o sistema? Explique sua resposta.
+**Descrição:** Crie um método estático chamado getMediaValor, que retorna o total
+acumulado dos valores dos produtos, dividido pelo número de produtos criados.
 
 **Resultado:**
 
@@ -80,19 +80,31 @@ Verificar o arquivo exercicio08.txt
 
 ---
 
-### Exercício 09 e 10
+### Exercício 07
 
-**Descrição:** Crie uma classe chamada ConjuntoProdutos que contenha um array que possa guardar até 100
-produtos e forneça métodos que permitam inserir, remover, atualizar, mostrar e atualizar o preço dos produtos. O conjunto não deve permitir que produtos com o mesmo código sejam cadastrados no conjunto.
-
-Baseado na classe Programa, crie uma classe TestaConjuntoProdutos que permita que o usuário use o teclado para utilizar todos os recursos da classe
-ConjuntoProdutos.
+**Descrição:** Modifique a classe TesteProduto e apresente o resultado do método estático
+getMediaValor em dois momentos. Antes da criação de qualquer produto, e
+depois da criação dos três produtos especificados nos exercícios do capítulo 1. Obs:
+Note que antes da criação de qualquer objeto, o valor de numeroProdutos será
+igual a zero. Neste caso, a tentativa da divisão de um número por zero resultará em
+erro. Você deve tratar esta situação.
 
 **Resultado:**
 
 ![Exemplo de saída do Exercício 09](imagens/Cap1Exercicio09.png)
 
-![Exemplo de saída do Exercício 10](imagens/Cap1Exercicio10.png)
+---
+
+### Exercício 08
+
+**Descrição:** Crie uma constante na classe Produto chamada VALOR_MAXIMO. Esta constante
+deve ter o valor de 50000. Modifique a classe TesteProduto e imprima uma
+mensagem no começo do programa: “O preço máximo de um produto é 50000”.
+Essa mensagem deve utilizar a constante definida na classe Produto.
+
+**Resultado:**
+
+![Exemplo de saída do Exercício 09](imagens/Cap1Exercicio09.png)
 
 ---
 
@@ -103,13 +115,13 @@ ConjuntoProdutos.
 No terminal, execute:
 
 ```sh
-git clone https://github.com/lipeqalves/java-exercicios-bsi-vol3-cap1.git
+git clone https://github.com/lipeqalves/java-exercicios-bsi-vol3-cap2.git
 ```
 
 Depois, acesse a pasta do projeto:
 
 ```sh
-cd java-exercicios-ufrpe-vol3-cap1
+cd java-exercicios-ufrpe-vol3-cap2
 ```
 
 ### 2. Compilar e executar o App.java
